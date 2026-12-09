@@ -1078,6 +1078,8 @@ Apache License 2.0
 
 Used by:
   - windows-link
+  - windows-link
+  - windows-sys
   - windows-sys
 
                                  Apache License
@@ -1496,6 +1498,7 @@ Apache License 2.0
 ================================================================================
 
 Used by:
+  - anstream
   - clap
   - clap_builder
   - clap_derive
@@ -2127,7 +2130,6 @@ Apache License 2.0
 ================================================================================
 
 Used by:
-  - anstream
   - anstyle-parse
   - anstyle-query
   - anstyle-wincon
