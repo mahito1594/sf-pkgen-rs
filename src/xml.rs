@@ -19,7 +19,7 @@ pub(crate) struct PackageXmlInput {
 /// - Indent: 4 spaces, newline: LF, trailing newline present
 pub(crate) fn generate_package_xml(input: &PackageXmlInput) -> String {
     let mut buf: Vec<u8> = Vec::new();
-    let mut writer = Writer::new_with_indent(&mut buf, b' ', 4);
+    let mut writer = Writer::new_with_indent(&mut buf, ' ', 4);
 
     // XML declaration
     writer
