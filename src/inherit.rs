@@ -754,15 +754,15 @@ mod tests {
             resolve_inherited_selections(&inherited, &org_types, &org_components, &HashSet::new());
 
         // Then: the selection does not contain both "*" and individual members
-        if let Some(selected) = selections.get("ApexClass") {
-            if selected.contains("*") {
-                // If wildcard is present, no individual members should be present
-                assert_eq!(
-                    selected.len(),
-                    1,
-                    "Wildcard selection must contain only '*', got: {selected:?}"
-                );
-            }
+        if let Some(selected) = selections.get("ApexClass")
+            && selected.contains("*")
+        {
+            // If wildcard is present, no individual members should be present
+            assert_eq!(
+                selected.len(),
+                1,
+                "Wildcard selection must contain only '*', got: {selected:?}"
+            );
         }
     }
 
